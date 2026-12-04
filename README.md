@@ -1,0 +1,1 @@
+FrutiCraft server resource pack.
